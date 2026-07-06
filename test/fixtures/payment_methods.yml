@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  stripe_payment_method_id: MyString
+  brand: MyString
+  last4: MyString
+  exp_month: 1
+  exp_year: 1
+  default: false
+
+two:
+  user: two
+  stripe_payment_method_id: MyString
+  brand: MyString
+  last4: MyString
+  exp_month: 1
+  exp_year: 1
+  default: false

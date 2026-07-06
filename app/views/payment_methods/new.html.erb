@@ -1,0 +1,19 @@
+<div class="max-w-lg mx-auto py-8" data-controller="card-enrollment" data-card-enrollment-publishable-key-value="<%= ENV['STRIPE_PUBLISHABLE_KEY'] %>" data-turbo="false">
+  <%= render RubyUI::Card.new do %>
+    <div class="p-8 space-y-4">
+      <h2 class="text-lg font-semibold">Add a payment method</h2>
+
+      <%= form_with url: payment_methods_path, method: :post do %>
+        <div class="space-y-3">
+          <div id="card-number-element" class="p-3 border rounded-md bg-white min-h-[44px]"></div>
+          <div class="flex gap-3">
+            <div id="card-expiry-element" class="w-1/2 p-3 border rounded-md bg-white min-h-[44px]"></div>
+            <div id="card-cvc-element" class="w-1/2 p-3 border rounded-md bg-white min-h-[44px]"></div>
+          </div>
+        </div>
+        <div id="card-errors" class="text-red-600 text-sm mt-2 mb-4"></div>
+
+        <%= render RubyUI::Button.new(type: "button", data: { action: "card-enrollment#submit" }, class: "w-full mt-4") { "Add card" } %>
+      <% end %>
+    <% end %>
+  </div>
