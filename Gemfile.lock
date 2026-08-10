@@ -346,7 +346,7 @@ GEM
       ruby_llm-schema (~> 0)
       zeitwerk (~> 2)
     ruby_llm-schema (0.4.0)
-    ruby_ui (1.4.0)
+    ruby_ui (1.6.0)
     rubyzip (3.4.1)
     securerandom (0.4.1)
     selenium-webdriver (4.45.0)
@@ -460,7 +460,7 @@ DEPENDENCIES
   rails (~> 8.1.3)
   rubocop-rails-omakase
   ruby_llm (~> 1.16)
-  ruby_ui (~> 1.4)
+  ruby_ui (~> 1.6)
   selenium-webdriver
   solid_cable
   solid_cache
@@ -599,7 +599,7 @@ CHECKSUMS
   ruby-vips (2.3.0) sha256=e685ec02c13969912debbd98019e50492e12989282da5f37d05f5471442f5374
   ruby_llm (1.16.0) sha256=26bd5310cf2ce55f74a60f8aae0b0d0327b586ff4532c84828103c3b2b905a18
   ruby_llm-schema (0.4.0) sha256=e930f5a5316f9301bff3fb7fe572e44727d05bb8e50621001bbb49a47d63b8da
-  ruby_ui (1.4.0) sha256=14bb76467f296637ffda2ed559d717bccde599ac9021d0e5858fbaf6c8d96830
+  ruby_ui (1.6.0) sha256=f845573284d39e391f3d7a1ed93ca3bc84f797ba094a7a2e91cf13ff11aa0550
   rubyzip (3.4.1) sha256=0a79e745b5c25872ebd148457df5665da8530ed8626c993b01457128f173ca02
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   selenium-webdriver (4.45.0) sha256=ecac65a4df86ac6f7d707e6dcbacaa9c08b6cf2b966babecfb9653c5aa13e2d1
