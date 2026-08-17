@@ -71,7 +71,7 @@ end
 
 gem "ruby_llm", "~> 1.16"
 gem "ruby_ui", "~> 1.4"
-gem "stripe", "~> 19.3"
+gem "stripe", "~> 19.5"
 
 gem "phlex-rails", "~> 2.4"
 
